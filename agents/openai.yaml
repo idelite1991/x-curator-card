@@ -1,0 +1,4 @@
+interface:
+  display_name: "X Curator Card"
+  short_description: "Generate X account recommendation cards and post copy."
+  default_prompt: "Use $x-curator-card to turn this X account list or URLs into a recommendation image and X post copy."
